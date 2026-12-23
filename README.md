@@ -40,19 +40,8 @@ Welcome to my GitHub profile! I'm a computer science student passionate about de
 
 A web-based platform designed to help pet owners access different pet care services, including veterinary checkups, grooming, bathing, boarding, daycare, training, and pet products.
 
-**Technologies:** React, Django, MySQL
+Mail: prakriti191@gmail.com
 
-### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
-### 🤝 Connect With Me
-
-- 💼 GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
-- 📧 Email: [Your Email Address]
-
----
 
 ⭐ *Thanks for visiting my profile! Feel free to explore my repositories and connect with me.*
